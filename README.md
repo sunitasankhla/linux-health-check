@@ -58,7 +58,7 @@ Overall status: CRITICAL
 ## Usage
 
 ```bash
-git clone https://github.com/<your-username>/linux-health-check.git
+git clone https://github.com/sunitasankhla/linux-health-check.git
 cd linux-health-check
 chmod +x healthcheck.sh
 
