@@ -1,0 +1,5 @@
+# Run the health check every 15 minutes and every day at 08:00 with a full report.
+# Install with:  crontab -e   (then paste these lines, fixing the path)
+
+*/15 * * * * /opt/linux-health-check/healthcheck.sh -q -c /opt/linux-health-check/healthcheck.conf >/dev/null 2>&1
+0 8 * * *    /opt/linux-health-check/healthcheck.sh -c /opt/linux-health-check/healthcheck.conf >/dev/null 2>&1

@@ -1,0 +1,22 @@
+# Copy to healthcheck.conf and edit, then run: ./healthcheck.sh -c healthcheck.conf
+
+# Thresholds (percent)
+CPU_WARN=70
+CPU_CRIT=90
+MEM_WARN=80
+MEM_CRIT=90
+DISK_WARN=80
+DISK_CRIT=90
+
+# Services to verify (systemd unit or process name), space separated
+SERVICES="sshd cron nginx"
+
+# Hostnames that must resolve through the system DNS
+DNS_HOSTS="google.com internal.example.com"
+
+# Where to append the report, and when to trim it
+LOG_FILE="/var/log/healthcheck.log"
+LOG_MAX_LINES=5000
+
+# Optional: email on WARNING or CRITICAL (needs the `mail` command)
+ALERT_EMAIL=""
